@@ -30,11 +30,11 @@ También se debe compilar Tordo.Reports y su UI antes del bootstrap compartido. 
 - UI local mediante gateway: http://127.0.0.1:8000/corvus/
 - Salud: /corvus/health mediante gateway, o http://127.0.0.1:8086/health
 
-Ver [arquitectura, contratos, continuidad y límites](docs/architecture.md). No hay migración de datos históricos ni despliegue de producción en esta primera fase.
+Ver [arquitectura, contratos, continuidad y límites](https://dev.tordo.io/tecolyt/ui/wiki?path=Z_Archivo%2FMigracion%20documental%202026-11-15%2FCorvus%2Fdocs%2Farchitecture.md). No hay migración de datos históricos ni despliegue de producción en esta primera fase.
 
 ## Piloto Acme disponible en DEV
 
-[Acme: ingesta Birdport/Amazilia y tres reportes](docs/acme-sales-ingestion-design.md), con reconocimiento de datos DEV y requisitos de homologación a la arquitectura Business. Estado: ejecutado y verificado. Ver [operación y aceptación](docs/acme-pilot-runbook.md).
+[Acme: ingesta Birdport/Amazilia y tres reportes](https://dev.tordo.io/tecolyt/ui/wiki?path=Z_Archivo%2FMigracion%20documental%202026-11-15%2FCorvus%2Fdocs%2Facme-sales-ingestion-design.md), con reconocimiento de datos DEV y requisitos de homologación a la arquitectura Business. Estado: ejecutado y verificado. Ver [operación y aceptación](https://dev.tordo.io/tecolyt/ui/wiki?path=Z_Archivo%2FMigracion%20documental%202026-11-15%2FCorvus%2Fdocs%2Facme-pilot-runbook.md).
 
 
 ## Ingesta por dominio, sin componentes por empresa
@@ -43,4 +43,30 @@ El producto organiza definiciones reutilizables de ingesta por dominio y scope d
 
 ## Publicación
 
-Ver [CI e imágenes para DEV](docs/RELEASE_DEV.md). La publicación utiliza la distribución Rust del SDK fijada a un commit; no depende de cambios locales sin publicar.
+Ver [CI e imágenes para DEV](https://dev.tordo.io/tecolyt/ui/wiki?path=Z_Archivo%2FMigracion%20documental%202026-11-15%2FCorvus%2Fdocs%2FRELEASE_DEV.md). La publicación utiliza la distribución Rust del SDK fijada a un commit; no depende de cambios locales sin publicar.
+
+<!-- tecolyt:documentacion-base:v1 -->
+
+## Identidad y responsables
+
+Propietario documental: Tordo interno. La asignación nominal del responsable técnico se mantiene en el proyecto; esta migración no asigna cargos ni crea registros de catálogo.
+
+## Mapa del repositorio
+
+`apps/`, `docs/`, `infra/`, `legacy/`, `scripts/`, `source/`. Consultar el detalle por componente en Desarrollo y en los anexos conservados.
+## Por dónde empezar
+
+[Desarrollo](docs/DESARROLLO.md) · [Configuración](docs/CONFIGURACION.md) · [Pruebas](docs/PRUEBAS.md)
+
+## Documentación canónica en la wiki
+
+[Mapa documental en la wiki](https://dev.tordo.io/tecolyt/ui/wiki?path=Gobierno%2FDocumentacion%2FRepositorios%2FCorvus%2FIndice.md) · [Referencias de desarrollo](https://dev.tordo.io/tecolyt/ui/wiki?path=Arquitectura%2FEstandares%2FIndice.md)
+
+## Registro documental adicional
+
+| Ruta | Motivo de conservación | Condición |
+|---|---|---|
+| `apps/ui/AGENTS.md` | CONSERVAR | Revisión del consumidor o condición de retiro antes de la baja |
+| `docs/runbook.md` | Fuente del manifiesto de manuales; preservar hechos y procedencia | Revisión del consumidor o condición de retiro antes de la baja |
+
+El registro corresponde a esta normalización documental. Los archivos de fuente editorial, contratos y herramientas conservan su autoridad hasta migrar sus consumidores; no se consideran otra definición funcional mantenida.

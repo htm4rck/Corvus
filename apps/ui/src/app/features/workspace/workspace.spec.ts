@@ -1,10 +1,13 @@
+import { ASSISTANT_PROVIDER } from '../../core/guides/assistant.providers';
+import { provideRouter } from '@angular/router';
+import { SCREEN_GUIDES_PROVIDER } from '../../core/guides/screen-guides.config';
 import { TestBed } from '@angular/core/testing';
 import { provideHttpClient } from '@angular/common/http';
 import { provideHttpClientTesting, HttpTestingController } from '@angular/common/http/testing';
 import { Workspace } from './workspace';
 describe('Workspace access boundary',()=>{
  it('clears previously loaded data before a different scope is requested',async()=>{
-  TestBed.configureTestingModule({imports:[Workspace],providers:[provideHttpClient(),provideHttpClientTesting()]});
+  TestBed.configureTestingModule({imports:[Workspace],providers:[provideRouter([]), SCREEN_GUIDES_PROVIDER,ASSISTANT_PROVIDER,provideHttpClient(),provideHttpClientTesting()]});
   const fixture=TestBed.createComponent(Workspace);const component=fixture.componentInstance;
   const http=TestBed.inject(HttpTestingController);
   http.expectOne('/health').flush({status:'ready'});

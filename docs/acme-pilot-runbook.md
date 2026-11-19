@@ -1,5 +1,5 @@
-# Operación del ejemplo Acme
+# Referencia documental
 
-El piloto inicial fue corregido para usar el producto configurable. Ver [runbook Corvus](runbook.md), `Tordo.Reports/docs/runbook.md` y `Tordo.Reports/examples/acme/catalog.json`. Acme conserva sus datos y tablero como configuración; no existe un componente Acme en el producto.
+El contenido completo se mantiene en la [wiki](https://dev.tordo.io/tecolyt/ui/wiki?path=Z_Archivo%2FMigracion%20documental%202026-11-15%2FCorvus%2Fdocs%2Facme-pilot-runbook.md).
 
-Para el ejemplo actual: empresa B20123456789 y tokenA del archivo privado `.runtime/stack.json`. La ingesta comercial y el catálogo ya están preparados en DEV. No hace falta volver a emitir comprobantes.
+Referencia de compatibilidad para `README.md`. No es otra copia editable del documento.
